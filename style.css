@@ -26,9 +26,11 @@ h1{font-size:clamp(36px,4.15vw,56px);letter-spacing:-.04em;text-wrap:balance}
 figure{margin:0;min-width:0}
 #plot{display:block;width:100%;cursor:crosshair}
 [hidden],#plot[hidden]{display:none}
-figcaption{font-size:14px;color:#dce9f8;margin:2px 6% 0}
-figcaption>span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:10px}
-#restart{padding:9px 0}
+figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;font-size:14px;color:#dce9f8;margin:2px 6% 0}
+#steps{color:var(--gold);text-align:right;font-variant-numeric:tabular-nums}
+#algorithm{color-scheme:dark;width:100%;border:1px solid #7893b5;border-radius:5px;background:var(--navy);color:white;padding:0 8px;height:44px;font:inherit;cursor:pointer}
+#algorithm:hover{border-color:var(--gold)}
+#restart{padding:8px 0;text-align:right}
 #restart span:first-child{color:var(--gold);font-size:18px;vertical-align:middle}
 #research{padding:62px 0 82px}
 h2{font-size:36px;letter-spacing:-1px;margin-bottom:40px}

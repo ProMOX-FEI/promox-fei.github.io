@@ -7,8 +7,8 @@
   <meta name="description" content="ProMOX is a chemical engineering research group at Centro Universitário FEI in São Bernardo do Campo, Brazil. Explore our work in process systems engineering.">
   <meta property="og:image" content="https://promox-fei.github.io/assets/promox_logo.png">
   <link rel="icon" href="assets/promox_icon.svg">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="site.js?v=2"></script>
 </head>
 <body>
 <header class="wrap">
@@ -31,7 +31,7 @@
       <figure>
         <noscript><img width="260" src="assets/promox_logo.svg" alt="ProMOX" style="background:white"></noscript>
         <svg id="plot" viewBox="0 0 540 400" hidden role="img" aria-labelledby="description">
-          <title id="description" data-pt="Trajetória de descida do gradiente até o mínimo de uma função quadrática.">A gradient descent path to the minimum of a quadratic function.</title>
+          <title id="description" data-pt="Trajetória até o mínimo de uma função quadrática. Selecione um ponto no gráfico para iniciar.">Path to the minimum of a quadratic function. Select a point on the plot to start.</title>
           <defs>
             <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
               <path d="M40 0H0V40" stroke="#94b6df" stroke-opacity=".2" fill="none"/>
@@ -48,7 +48,18 @@
           <circle cx="324" cy="206" r="13" fill="none" stroke="#f2b134"/>
           <circle cx="324" cy="206" r="7" fill="#f2b134"/>
         </svg>
-        <figcaption hidden><span data-pt="Descida do gradiente">Gradient descent</span><button id="restart"><span aria-hidden="true">↻</span> <span data-pt="Mudar ponto inicial">Change starting point</span></button></figcaption>
+        <figcaption hidden>
+          <label for="algorithm" data-pt="Algoritmo de otimização">Optimization algorithm</label>
+          <output id="steps" for="algorithm restart"></output>
+          <select id="algorithm">
+            <option value="gradient" data-pt="Descida do gradiente">Gradient descent</option>
+            <option value="momentum" data-pt="Gradiente com momento">Momentum</option>
+            <option value="coordinate" data-pt="Descida por coordenadas">Coordinate descent</option>
+            <option value="conjugate" data-pt="Gradientes conjugados">Conjugate gradient</option>
+            <option value="newton" data-pt="Método de Newton">Newton’s method</option>
+          </select>
+          <button id="restart"><span aria-hidden="true">↻</span> <span data-pt="Novo início">New start</span></button>
+        </figcaption>
       </figure>
     </div>
   </section>
