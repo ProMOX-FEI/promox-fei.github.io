@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ProMOX · Process Modelling, Optimization, Control and Simulation | FEI</title>
+  <meta name="description" content="ProMOX is a chemical engineering research group at Centro Universitário FEI in São Bernardo do Campo, Brazil. Explore our work in process systems engineering.">
+  <meta property="og:image" content="https://promox-fei.github.io/assets/promox_logo.png">
+  <link rel="icon" href="assets/promox_icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./"><img src="assets/promox_icon.svg" width="66" height="53" alt=""><span>Pro<b>MOX</b></span></a>
+  <nav>
+    <a href="#research" data-pt="Linhas de pesquisa">Research areas</a>
+    <a href="https://github.com/ProMOX-FEI">GitHub <span aria-hidden="true">↗</span></a>
+    <div class="lang" hidden><button lang="en" aria-pressed="true">EN</button><span>/</span><button lang="pt-BR" aria-pressed="false">PT</button></div>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="copy">
+        <p class="eyebrow" data-pt="Engenharia Química · FEI">Chemical Engineering · FEI</p>
+        <h1 data-pt="Modelagem, Otimização, Controle e Simulação de Processos">Process Modelling, Optimization, Control and Simulation</h1>
+        <p class="summary" data-pt="No ProMOX, desenvolvemos modelos matemáticos para entender como os processos químicos se comportam e como podemos operá-los.">At ProMOX, we develop mathematical models to understand how chemical processes behave and how best to operate them.</p>
+        <a class="cta" href="https://github.com/ProMOX-FEI/research-index"><span data-pt="Catálogo de pesquisas">Browse research index</span> ↗</a>
+      </div>
+      <figure>
+        <noscript><img width="260" src="assets/promox_logo.svg" alt="ProMOX" style="background:white"></noscript>
+        <svg id="plot" viewBox="0 0 540 400" hidden role="img" aria-labelledby="description">
+          <title id="description" data-pt="Trajetória de descida do gradiente até o mínimo de uma função quadrática.">A gradient descent path to the minimum of a quadratic function.</title>
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M40 0H0V40" stroke="#94b6df" stroke-opacity=".2" fill="none"/>
+              <path d="M0 4V0H4" stroke="#afcbea" stroke-opacity=".55" fill="none"/>
+            </pattern>
+            <radialGradient id="fade"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+            <mask id="bounds"><ellipse cx="270" cy="200" rx="274" ry="201" fill="url(#fade)"/></mask>
+          </defs>
+          <g mask="url(#bounds)">
+            <rect width="540" height="400" fill="url(#grid)"/>
+            <g id="contours" fill="none" stroke="#a6cef7" transform="translate(324 206) rotate(-32)"></g>
+          </g>
+          <g fill="#f2b134" id="path"></g>
+          <circle cx="324" cy="206" r="13" fill="none" stroke="#f2b134"/>
+          <circle cx="324" cy="206" r="7" fill="#f2b134"/>
+        </svg>
+        <figcaption hidden><span data-pt="Descida do gradiente">Gradient descent</span><button id="restart"><span aria-hidden="true">↻</span> <span data-pt="Mudar ponto inicial">Change starting point</span></button></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="research" class="wrap">
+    <h2 data-pt="Linhas de pesquisa">Research areas</h2>
+    <div class="areas">
+      <article>
+        <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 3v33h42M7 31C22 30 18 7 43 6"/><path class="accent" d="M10 25h1m5 4h1m4-12h1m6-5h1m6 1h1m4-10h1"/></svg>
+        <h3 data-pt="Modelagem">Modelling</h3>
+        <p data-pt="Combinamos balanços de massa e energia com dados experimentais para descrever reações e operações unitárias.">We combine mass and energy balances with experimental data to describe reactions and unit operations.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 40" aria-hidden="true"><g transform="rotate(-32 24 20)"><ellipse cx="24" cy="20" rx="23" ry="14"/><ellipse cx="24" cy="20" rx="15" ry="9"/><ellipse cx="24" cy="20" rx="7" ry="4"/></g><path class="accent" d="M24 20h.1"/></svg>
+        <h3 data-pt="Otimização">Optimization</h3>
+        <p data-pt="Avaliamos como as condições de operação afetam o rendimento, o consumo de energia e o custo de um processo.">We examine how operating conditions affect yield, energy consumption and cost within process constraints.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M1 13h5m10 0h6m14 0h10m-4 0v18H11V18M22 6h14v14H22z"/><circle cx="11" cy="13" r="5"/><path class="accent" d="M42 13h.1"/></svg>
+        <h3 data-pt="Controle">Control</h3>
+        <p data-pt="Estudamos como a realimentação pode manter variáveis como temperatura e composição próximas dos valores desejados diante de perturbações.">We study how feedback can keep temperature, composition and other variables close to their targets as conditions change.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 3v33h42M6 31C14 31 13 4 21 4S28 24 35 24s5-9 10-9"/><path stroke-dasharray="3 4" d="M6 15h36"/><path class="accent" d="M21 4h.1"/></svg>
+        <h3 data-pt="Simulação">Simulation</h3>
+        <p data-pt="Simulamos cenários de operação para prever como uma planta responde a mudanças na alimentação ou na configuração dos equipamentos.">We simulate operating scenarios to predict how a plant responds to changes in feed conditions or equipment configuration.</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div><strong>ProMOX · Centro Universitário FEI</strong><br><span data-pt="Departamento de Engenharia Química · São Bernardo do Campo, Brasil">Department of Chemical Engineering · São Bernardo do Campo, Brazil</span></div>
+  <a href="https://portal.fei.edu.br/">FEI ↗</a>
+</div></footer>
+</body>
+</html>
